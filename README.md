@@ -3,8 +3,8 @@
 A small procedural Python program for a nursery. It uses sample data and in-memory dictionaries/lists, so no institutional records or live services are needed.
 
 ## Core operations
-1. View/add plant stock by variety, size, batch, and quantity.
-2. Create an order that reserves available quantity.
+1. View/add plant stock using `stock_id`, `batch_id`, `variety`, `size`, and `quantity`.
+2. Create an order using `order_id`, `customer_name`, `stock_id`, and `quantity`; it reserves available quantity.
 3. View a pickup list for staff preparation.
 
 ## Run in VS Code
